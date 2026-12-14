@@ -284,4 +284,5 @@ Through this project, the following technical concepts will be explored:
 
 ---
 
-**TenantOS – One Platform. Multiple Organizations. Complete Data Isolation.**
+**TenantOS – One Platform. Multiple Organizations. Complete Data Isolation.**#   T e n a n t O S - M u l t i - T e n a n t - B 2 B - S a a S - A r c h i t e c t u r e  
+ 
